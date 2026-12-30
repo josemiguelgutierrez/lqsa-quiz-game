@@ -1,10 +1,10 @@
-# LQSA Quiz Game
-
-Es una app para Android de preguntas sobre la serie La que se avecina. El jugador va respondiendo preguntas por niveles, de más fácil a más difícil, y al pasarlos gana experiencia, sube el nivel de su cuenta y así puede desbloquear otros modos de juego.
-
 Proyecto Intermodular de 2.º DAM.
 
 Grupo 7 formado por: Ignacio Sedano Fiñana y José Miguel Gutiérrez López.
+
+# LQSA Quiz Game
+
+Es una app para Android de preguntas sobre la serie La que se avecina. El jugador va respondiendo preguntas por niveles, de más fácil a más difícil, y al pasarlos gana experiencia, sube el nivel de su cuenta y así puede desbloquear otros modos de juego.
 
 ## Estructura del proyecto
 
